@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Layanan Kami – FleetFlow</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.page-header{background:var(--brand);color:#fff;padding:80px 0;text-align:center}
+.page-header h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:16px}
+.page-header p{font-size:1.15rem;max-width:60ch;margin:0 auto;opacity:.9}
+.service-section{padding:80px 0;border-bottom:1px solid var(--line)}
+.service-section:nth-child(even){background:var(--tint)}
+.service-section .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.service-content h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:16px;color:var(--brand)}
+.service-content p{margin-bottom:16px;line-height:1.8}
+.service-features{list-style:none;margin:24px 0;padding:0}
+.service-features li{padding:10px 0;padding-left:30px;position:relative}
+.service-features li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700;font-size:1.2rem}
+.service-image{border-radius:12px;height:400px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:4rem;background-size:cover;background-position:center}
+@media(max-width:860px){.service-section .wrap{grid-template-columns:1fr}.service-image{height:250px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Solusi logistik global sejak 2015</span>
+  <span><button data-lang="id" aria-pressed="true">ID</button>|<button data-lang="en" aria-pressed="false">EN</button></span>
+</div></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html">FleetFlow</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Navigasi utama">
+      <ul>
+        <li><button class="dd" aria-expanded="false">Perusahaan</button>
+          <ul class="sub"><li><a href="tentang.html">Tentang Kami</a></li><li><a href="tentang.html#visi">Visi & Misi</a></li><li><a href="tentang.html#sejarah">Sejarah</a></li></ul></li>
+        <li><button class="dd" aria-expanded="false">Layanan</button>
+          <ul class="sub"><li><a href="#ekspor">Jasa Ekspor</a></li><li><a href="#import">Jasa Impor</a></li><li><a href="#customs">Customs Clearance</a></li><li><a href="#logistik">Logistik Global</a></li></ul></li>
+        <li><a href="index.html#tracking">Tracking</a></li>
+        <li><a href="index.html#berita">Berita</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="wrap">
+      <h1>Layanan Kami</h1>
+      <p>Solusi lengkap untuk kebutuhan ekspor-impor bisnis Anda</p>
+    </div>
+  </section>
+
+  <section class="service-section" id="ekspor">
+    <div class="wrap">
+      <div class="service-content">
+        <h2>Jasa Ekspor</h2>
+        <p>Kami menyediakan layanan ekspor komprehensif yang membantu produk Indonesia menjangkau pasar internasional dengan mudah dan efisien.</p>
+        <ul class="service-features">
+          <li>Pengurusan dokumen ekspor (PEB, invoice, packing list)</li>
+          <li>Konsultasi klasifikasi HS Code dan regulasi negara tujuan</li>
+          <li>Packing dan labeling sesuai standar internasional</li>
+          <li>Pengiriman via laut (FCL/LCL) dan udara</li>
+          <li>Asuransi kargo untuk keamanan pengiriman</li>
+          <li>Tracking real-time dari gudang hingga tujuan</li>
+        </ul>
+        <a class="btn" href="kontak.html">Konsultasi Gratis</a>
+      </div>
+      <div class="service-image" style="background-image:url('aset/kontainer-diangkat.jpg')"></div>
+    </div>
+  </section>
+
+  <section class="service-section" id="import">
+    <div class="wrap">
+      <div class="service-image" style="background-image:url('aset/perahu.jpg')"></div>
+      <div class="service-content">
+        <h2>Jasa Impor</h2>
+        <p>Solusi impor terintegrasi untuk memenuhi kebutuhan bahan baku, mesin, dan barang jadi dari berbagai negara dengan proses yang lancar dan transparan.</p>
+        <ul class="service-features">
+          <li>Pengurusan izin impor (API, NPIK, Lartas)</li>
+          <li>Sourcing supplier terpercaya di negara asal</li>
+          <li>Negosiasi harga dan terms of payment</li>
+          <li>Pengurusan Letter of Credit (L/C)</li>
+          <li>Customs clearance di pelabuhan Indonesia</li>
+          <li>Delivery ke gudang atau pabrik Anda</li>
+        </ul>
+        <a class="btn" href="kontak.html">Mulai Impor</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-section" id="customs">
+    <div class="wrap">
+      <div class="service-content">
+        <h2>Customs Clearance</h2>
+        <p>Tim ahli bea cukai kami memastikan proses clearance berjalan cepat, legal, dan tanpa hambatan di semua pelabuhan utama Indonesia.</p>
+        <ul class="service-features">
+          <li>Pre-classification HS Code untuk akurasi bea masuk</li>
+          <li>Pengurusan NPWP importir/eksportir</li>
+          <li>Penyusunan dan verifikasi dokumen kepabeanan</li>
+          <li>Penanganan inspeksi fisik dan dokumen</li>
+          <li>Konsultasi tarif bea masuk dan pajak impor</li>
+          <li>Penyelesaian sengketa kepabeanan</li>
+        </ul>
+        <a class="btn" href="kontak.html">Hubungi Ahli BC</a>
+      </div>
+      <div class="service-image" style="background-image:url('aset/gambar-3orang-bawa-....jpg')"></div>
+    </div>
+  </section>
+
+  <section class="service-section" id="logistik">
+    <div class="wrap">
+      <div class="service-image" style="background-image:url('aset/truk-di-jalan.jpg')"></div>
+      <div class="service-content">
+        <h2>Logistik Global</h2>
+        <p>Jaringan mitra logistik global yang kuat memungkinkan kami menawarkan solusi pengiriman multimodal dengan harga kompetitif dan visibilitas penuh.</p>
+        <ul class="service-features">
+          <li>Pengiriman laut FCL (Full Container Load)</li>
+          <li>Pengiriman laut LCL (Less than Container Load)</li>
+          <li>Pengiriman udara untuk cargo urgent</li>
+          <li>Multimodal transport (laut-udara-darat)</li>
+          <li>Warehousing dan distribusi di negara tujuan</li>
+          <li>Supply chain management end-to-end</li>
+        </ul>
+        <a class="btn" href="kontak.html">Dapatkan Penawaran</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="report" style="padding:56px 0">
+    <div class="wrap">
+      <div><h2>Butuh Solusi Khusus?</h2><p>Tim kami siap merancang solusi logistik custom sesuai kebutuhan spesifik bisnis Anda.</p></div>
+      <a class="btn" href="kontak.html">Diskusikan Kebutuhan</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><h3>FleetFlow</h3><p>Solusi logistik global untuk ekspor-impor. Menghubungkan bisnis Indonesia ke dunia.</p></div>
+    <div><h3>Tautan</h3><ul><li><a href="tentang.html">Tentang Kami</a></li><li><a href="layanan.html">Layanan</a></li><li><a href="index.html#berita">Berita</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
+    <div><h3>Layanan</h3><ul><li><a href="#ekspor">Jasa Ekspor</a></li><li><a href="#import">Jasa Impor</a></li><li><a href="#customs">Customs Clearance</a></li><li><a href="kontak.html">Pengaduan</a></li></ul></div>
+  </div>
+  <div class="copy">© <span id="year"></span> FleetFlow. Seluruh hak dilindungi.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kontak Kami – FleetFlow</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.page-header{background:var(--brand);color:#fff;padding:80px 0;text-align:center}
+.page-header h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:16px}
+.page-header p{font-size:1.15rem;max-width:60ch;margin:0 auto;opacity:.9}
+.contact-section{padding:80px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact-info h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:20px;color:var(--brand)}
+.contact-info p{margin-bottom:16px;line-height:1.8}
+.info-item{display:flex;gap:16px;margin-bottom:24px;align-items:flex-start}
+.info-icon{width:48px;height:48px;background:var(--tint);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0;font-weight:700;color:var(--brand)}
+.info-content h3{margin:0 0 6px;font-size:1.1rem;color:var(--brand)}
+.info-content p{margin:0;color:var(--muted)}
+.contact-form{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:32px}
+.contact-form h3{font-size:1.4rem;margin-bottom:20px;color:var(--brand)}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;margin-bottom:8px;font-weight:600;color:var(--ink)}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:6px;font:inherit;font-size:1rem;background:#fff}
+.form-group textarea{min-height:120px;resize:vertical}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.submit-btn{width:100%;background:var(--brand);color:#fff;padding:14px;border:0;border-radius:6px;font:600 1rem var(--body);cursor:pointer}
+.submit-btn:hover{opacity:.9}
+.wa-box{background:#f7f8fa;border:1px solid var(--line);border-radius:12px;padding:28px;margin-top:32px;text-align:center}
+.wa-box h3{font-size:1.2rem;margin-bottom:12px;color:var(--brand)}
+.wa-box p{margin:0 0 18px;color:var(--muted)}
+.office-photo{width:100%;border-radius:12px;margin-top:32px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Solusi logistik global sejak 2015</span>
+  <span><button data-lang="id" aria-pressed="true">ID</button>|<button data-lang="en" aria-pressed="false">EN</button></span>
+</div></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html">FleetFlow</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Navigasi utama">
+      <ul>
+        <li><button class="dd" aria-expanded="false">Perusahaan</button>
+          <ul class="sub"><li><a href="tentang.html">Tentang Kami</a></li><li><a href="tentang.html#visi">Visi & Misi</a></li><li><a href="tentang.html#sejarah">Sejarah</a></li></ul></li>
+        <li><button class="dd" aria-expanded="false">Layanan</button>
+          <ul class="sub"><li><a href="layanan.html#ekspor">Jasa Ekspor</a></li><li><a href="layanan.html#import">Jasa Impor</a></li><li><a href="layanan.html#customs">Customs Clearance</a></li><li><a href="layanan.html#logistik">Logistik Global</a></li></ul></li>
+        <li><a href="index.html#tracking">Tracking</a></li>
+        <li><a href="index.html#berita">Berita</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="wrap">
+      <h1>Hubungi Kami</h1>
+      <p>Tim kami siap membantu kebutuhan ekspor-impor bisnis Anda</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Informasi Kontak</h2>
+          <p>Jangan ragu untuk menghubungi kami. Tim customer service dan sales kami akan merespons dalam waktu 1x24 jam pada hari kerja.</p>
+          
+          <div class="info-item">
+            <div class="info-icon">LOC</div>
+            <div class="info-content">
+              <h3>Alamat Kantor</h3>
+              <p>Jl. Pelabuhan Raya No. 88<br>Jakarta Utara 14310<br>Indonesia</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">MAIL</div>
+            <div class="info-content">
+              <h3>Email</h3>
+              <p>info@fleetflow.co.id<br>sales@fleetflow.co.id</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">TEL</div>
+            <div class="info-content">
+              <h3>Telepon</h3>
+              <p>(021) 555-0199<br>+62 812-3456-789 (WhatsApp)</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <div class="info-icon">CLK</div>
+            <div class="info-content">
+              <h3>Jam Kerja</h3>
+              <p>Senin - Jumat: 08.00 - 17.00 WIB<br>Sabtu: 08.00 - 12.00 WIB</p>
+            </div>
+          </div>
+          
+          <div class="wa-box">
+            <h3>Chat Langsung via WhatsApp</h3>
+            <p>Dapatkan respons lebih cepat untuk konsultasi gratis!</p>
+            <a class="btn" href="https://wa.me/628123456789?text=Halo%2C%20saya%20ingin%20konsultasi%20tentang%20layanan%20ekspor-impor%20FleetFlow." rel="noopener" target="_blank">Chat Sekarang</a>
+          </div>
+          
+          <img src="aset/perusahaan-awal.jpg" alt="Kantor FleetFlow" class="office-photo">
+        </div>
+        
+        <div class="contact-form">
+          <h3>Kirim Pesan</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap *</label>
+              <input type="text" id="nama" name="nama" required placeholder="Masukkan nama lengkap Anda">
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="contoh@email.com">
+            </div>
+            
+            <div class="form-group">
+              <label for="telepon">Nomor Telepon / WhatsApp</label>
+              <input type="tel" id="telepon" name="telepon" placeholder="+62 xxx-xxxx-xxxx">
+            </div>
+            
+            <div class="form-group">
+              <label for="perusahaan">Nama Perusahaan</label>
+              <input type="text" id="perusahaan" name="perusahaan" placeholder="Nama perusahaan Anda">
+            </div>
+            
+            <div class="form-group">
+              <label for="layanan">Layanan yang Diminati *</label>
+              <select id="layanan" name="layanan" required>
+                <option value="">Pilih layanan...</option>
+                <option value="ekspor">Jasa Ekspor</option>
+                <option value="import">Jasa Impor</option>
+                <option value="customs">Customs Clearance</option>
+                <option value="logistik">Logistik Global</option>
+                <option value="lainnya">Lainnya</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="pesan">Pesan *</label>
+              <textarea id="pesan" name="pesan" required placeholder="Ceritakan kebutuhan ekspor-impor Anda..."></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">Kirim Pesan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><h3>FleetFlow</h3><p>Solusi logistik global untuk ekspor-impor. Menghubungkan bisnis Indonesia ke dunia.</p></div>
+    <div><h3>Tautan</h3><ul><li><a href="tentang.html">Tentang Kami</a></li><li><a href="layanan.html">Layanan</a></li><li><a href="index.html#berita">Berita</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
+    <div><h3>Layanan</h3><ul><li><a href="layanan.html#ekspor">Jasa Ekspor</a></li><li><a href="layanan.html#import">Jasa Impor</a></li><li><a href="layanan.html#customs">Customs Clearance</a></li><li><a href="kontak.html">Pengaduan</a></li></ul></div>
+  </div>
+  <div class="copy">© <span id="year"></span> FleetFlow. Seluruh hak dilindungi.</div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+// Form submission handler
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert('Terima kasih! Pesan Anda telah terkirim. Tim kami akan menghubungi Anda segera.');
+  this.reset();
+});
+</script>
+</body>
+</html>

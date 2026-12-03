@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tentang Kami – FleetFlow</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.page-header{background:var(--brand);color:#fff;padding:80px 0;text-align:center}
+.page-header h1{font-size:clamp(2rem,5vw,3rem);margin-bottom:16px}
+.page-header p{font-size:1.15rem;max-width:60ch;margin:0 auto;opacity:.9}
+.content-section{padding:80px 0}
+.content-section .wrap{max-width:900px}
+.content-section h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:20px;color:var(--brand)}
+.content-section p{margin-bottom:16px;line-height:1.8}
+.timeline{border-left:3px solid var(--brand);padding-left:30px;margin:40px 0}
+.timeline-item{margin-bottom:30px;position:relative}
+.timeline-item::before{content:"";position:absolute;left:-38px;top:0;width:16px;height:16px;border-radius:50%;background:var(--brand);border:3px solid #fff}
+.timeline-year{font-weight:700;color:var(--brand);font-size:1.1rem;margin-bottom:8px}
+.values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:40px}
+.value-card{background:var(--tint);border-radius:12px;padding:28px;text-align:center}
+.value-card h3{color:var(--brand);margin-bottom:12px;font-size:1.2rem}
+.value-card p{margin:0;color:var(--muted)}
+.team-photo{width:100%;max-width:600px;border-radius:12px;margin:32px auto;display:block}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Solusi logistik global sejak 2015</span>
+  <span><button data-lang="id" aria-pressed="true">ID</button>|<button data-lang="en" aria-pressed="false">EN</button></span>
+</div></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html">FleetFlow</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Navigasi utama">
+      <ul>
+        <li><button class="dd" aria-expanded="false">Perusahaan</button>
+          <ul class="sub"><li><a href="tentang.html">Tentang Kami</a></li><li><a href="#visi">Visi & Misi</a></li><li><a href="#sejarah">Sejarah</a></li></ul></li>
+        <li><button class="dd" aria-expanded="false">Layanan</button>
+          <ul class="sub"><li><a href="layanan.html#ekspor">Jasa Ekspor</a></li><li><a href="layanan.html#import">Jasa Impor</a></li><li><a href="layanan.html#customs">Customs Clearance</a></li><li><a href="layanan.html#logistik">Logistik Global</a></li></ul></li>
+        <li><a href="index.html#tracking">Tracking</a></li>
+        <li><a href="index.html#berita">Berita</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-header">
+    <div class="wrap">
+      <h1>Tentang FleetFlow</h1>
+      <p>Membangun jembatan perdagangan internasional untuk Indonesia yang lebih maju</p>
+    </div>
+  </section>
+
+  <section class="content-section" id="visi">
+    <div class="wrap">
+      <h2>Visi & Misi</h2>
+      <p><strong>Visi:</strong> Menjadi perusahaan logistik ekspor-impor terdepan di Asia Tenggara yang mengutamakan inovasi, integritas, dan kepuasan pelanggan.</p>
+      <p><strong>Misi:</strong></p>
+      <ul style="line-height:2;margin-left:20px">
+        <li>Menyediakan layanan ekspor-impor terintegrasi dengan standar kualitas internasional</li>
+        <li>Membantu pelaku usaha Indonesia menembus pasar global dengan solusi logistik yang efisien</li>
+        <li>Mengembangkan teknologi tracking dan manajemen logistik yang transparan dan real-time</li>
+        <li>Membangun kemitraan strategis dengan jaringan logistik global</li>
+        <li>Berkontribusi pada pertumbuhan ekonomi nasional melalui peningkatan volume perdagangan internasional</li>
+      </ul>
+      
+      <div class="values-grid">
+        <div class="value-card">
+          <h3>Integritas</h3>
+          <p>Kami menjunjung tinggi kejujuran dan transparansi dalam setiap transaksi</p>
+        </div>
+        <div class="value-card">
+          <h3>Inovasi</h3>
+          <p>Terus beradaptasi dengan teknologi terbaru untuk layanan yang lebih baik</p>
+        </div>
+        <div class="value-card">
+          <h3>Profesionalisme</h3>
+          <p>Tim ahli berpengalaman siap memberikan solusi terbaik</p>
+        </div>
+        <div class="value-card">
+          <h3>Kepuasan Pelanggan</h3>
+          <p>Komitmen penuh untuk melampaui ekspektasi klien</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section" id="sejarah" style="background:var(--tint)">
+    <div class="wrap">
+      <h2>Sejarah Perusahaan</h2>
+      <p>FleetFlow didirikan pada tahun 2015 oleh sekelompok profesional di bidang logistik dan perdagangan internasional yang memiliki visi untuk memudahkan akses pelaku usaha Indonesia ke pasar global.</p>
+      
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2015</div>
+          <p>FleetFlow resmi berdiri di Jakarta dengan fokus pada jasa forwarding dan customs clearance</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2017</div>
+          <p>Memperluas layanan ke jasa ekspor lengkap dan membuka kantor cabang di Surabaya</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2019</div>
+          <p>Meluncurkan sistem tracking online real-time dan mencapai milestone 1000 pengiriman sukses</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2021</div>
+          <p>Ekspansi ke layanan impor dan membangun kemitraan dengan 30+ negara</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2023</div>
+          <p>Mendapatkan sertifikasi ISO 9001:2015 untuk manajemen mutu layanan logistik</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2026</div>
+          <p>Menjangkau 50+ negara dengan 5000+ pengiriman sukses dan tingkat kepuasan klien 98%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="wrap">
+      <h2>Tim Manajemen</h2>
+      <p>Dipimpin oleh profesional berpengalaman di bidang logistik internasional, FleetFlow memiliki tim yang berkomitmen untuk memberikan layanan terbaik kepada setiap klien.</p>
+      <img src="aset/gambar-3-orang-meeti....jpg" alt="Tim FleetFlow sedang meeting" class="team-photo">
+      <p>Dengan kombinasi keahlian teknis, pengetahuan regulasi perdagangan internasional, dan jaringan mitra global yang kuat, kami siap menjadi partner terpercaya untuk kebutuhan ekspor-impor bisnis Anda.</p>
+      <a class="btn" href="kontak.html" style="margin-top:24px">Hubungi Kami</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><h3>FleetFlow</h3><p>Solusi logistik global untuk ekspor-impor. Menghubungkan bisnis Indonesia ke dunia.</p></div>
+    <div><h3>Tautan</h3><ul><li><a href="tentang.html">Tentang Kami</a></li><li><a href="layanan.html">Layanan</a></li><li><a href="index.html#berita">Berita</a></li><li><a href="kontak.html">Kontak</a></li></ul></div>
+    <div><h3>Layanan</h3><ul><li><a href="layanan.html#ekspor">Jasa Ekspor</a></li><li><a href="layanan.html#import">Jasa Impor</a></li><li><a href="layanan.html#customs">Customs Clearance</a></li><li><a href="kontak.html">Pengaduan</a></li></ul></div>
+  </div>
+  <div class="copy">© <span id="year"></span> FleetFlow. Seluruh hak dilindungi.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
